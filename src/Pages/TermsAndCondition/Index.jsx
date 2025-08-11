@@ -4,12 +4,17 @@ import {
   CheckCircleIcon,
   InformationCircleIcon,
 } from "@heroicons/react/20/solid";
+import ReactMarkdown from "react-markdown";
+import termsAndCondition from "./terms-and-conditions.md?raw";
 
 const IndexTermsAndCondition = () => {
   return (
     <>
       <SiteLayout>
         <div className="px-6 py-32 lg:px-8">
+          <div className="text-black bg-white markdown-body dark:text-gray-200 dark:bg-gray-900">
+            <ReactMarkdown>{termsAndCondition}</ReactMarkdown>
+          </div>
           <div className="max-w-3xl mx-auto text-gray-300 text-base/7">
             <p className="font-semibold text-indigo-600 text-base/7">
               Introducing
